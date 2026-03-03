@@ -1,0 +1,1 @@
+D:\UnityProject\QuizChallenge\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\d1g3d5s5\obj\arm64-v8a

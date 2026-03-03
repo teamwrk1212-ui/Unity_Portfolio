@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 15c562bc77791654f83e5a576628dc95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2121599596723442706
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_0
+  - first:
+      213: 5586573343702628413
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_1
+  - first:
+      213: 5236890831053395257
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_2
+  - first:
+      213: 4539081919399879989
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_3
+  - first:
+      213: 3788878861467363040
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_4
+  - first:
+      213: 3620948455408764679
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_5
+  - first:
+      213: 92368451505776428
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_6
+  - first:
+      213: -4022043117656376752
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_7
+  - first:
+      213: 7162717002077015699
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_8
+  - first:
+      213: -5057035653540256518
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_9
+  - first:
+      213: -8135481047922880910
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_10
+  - first:
+      213: 8695668508578672478
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_11
+  - first:
+      213: -6576579691628280368
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_12
+  - first:
+      213: 8741383948305147474
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_13
+  - first:
+      213: 1320789022736547637
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_14
+  - first:
+      213: -7383012310266067099
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_15
+  - first:
+      213: 387952832469713657
+    second: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_0
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 449
+        width: 652
+        height: 652
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebefa158609e82e0800000000000000
+      internalID: -2121599596723442706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_1
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 449
+        width: 1193
+        height: 652
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38bf0f6bde778d40800000000000000
+      internalID: 5586573343702628413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_2
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 894
+        width: 652
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9351070f67c2da840800000000000000
+      internalID: 5236890831053395257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_3
+      rect:
+        serializedVersion: 2
+        x: 3079
+        y: 149
+        width: 653
+        height: 952
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5356a34e4fe0efe30800000000000000
+      internalID: 4539081919399879989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_4
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 633
+        width: 612
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6afba004dc49430800000000000000
+      internalID: 3788878861467363040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_5
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 525
+        width: 652
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70783a28f61304230800000000000000
+      internalID: 3620948455408764679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_6
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 370
+        width: 652
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2764740e98284100800000000000000
+      internalID: 92368451505776428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_7
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 161
+        width: 105
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a79cc1815de28c0800000000000000
+      internalID: -4022043117656376752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_8
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 161
+        width: 105
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e8377e925176360800000000000000
+      internalID: 7162717002077015699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_9
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 149
+        width: 253
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af46f3ecddcc1d9b0800000000000000
+      internalID: -5057035653540256518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_10
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 245
+        width: 950
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e42ad2717f81f80800000000000000
+      internalID: -8135481047922880910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_11
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 120
+        width: 224
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fe16adf683da870800000000000000
+      internalID: 8695668508578672478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_12
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 245
+        width: 174
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5c27b5d9b4bb4a0800000000000000
+      internalID: -6576579691628280368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_13
+      rect:
+        serializedVersion: 2
+        x: 2556
+        y: 245
+        width: 174
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256a70c1362af4970800000000000000
+      internalID: 8741383948305147474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_14
+      rect:
+        serializedVersion: 2
+        x: 2795
+        y: 245
+        width: 174
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f727b4e92645210800000000000000
+      internalID: 1320789022736547637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_15
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 161
+        width: 950
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5674142bb654a8990800000000000000
+      internalID: -7383012310266067099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_16
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 161
+        width: 652
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2c6f0bb09426500800000000000000
+      internalID: 387952832469713657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_0: -2121599596723442706
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_1: 5586573343702628413
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_10: -8135481047922880910
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_11: 8695668508578672478
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_12: -6576579691628280368
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_13: 8741383948305147474
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_14: 1320789022736547637
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_15: -7383012310266067099
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_16: 387952832469713657
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_2: 5236890831053395257
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_3: 4539081919399879989
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_4: 3788878861467363040
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_5: 3620948455408764679
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_6: 92368451505776428
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_7: -4022043117656376752
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_8: 7162717002077015699
+      vecteezy_game-ui-elements-with-gold-frame-in-medieval-style_23869687_9: -5057035653540256518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
